@@ -1,0 +1,15 @@
+# Secrets and Credentials
+.env
+
+# Python Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# uv specific (optional but recommended)
+.python-version
